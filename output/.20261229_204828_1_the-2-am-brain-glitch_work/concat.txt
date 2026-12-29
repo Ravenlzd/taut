@@ -1,0 +1,11 @@
+file '/Users/raven/Desktop/projects/tiktok-faceless-factory/output/.20261229_204828_1_the-2-am-brain-glitch_work/scene_00.png'
+duration 4.000
+file '/Users/raven/Desktop/projects/tiktok-faceless-factory/output/.20261229_204828_1_the-2-am-brain-glitch_work/scene_01.png'
+duration 4.000
+file '/Users/raven/Desktop/projects/tiktok-faceless-factory/output/.20261229_204828_1_the-2-am-brain-glitch_work/scene_02.png'
+duration 4.000
+file '/Users/raven/Desktop/projects/tiktok-faceless-factory/output/.20261229_204828_1_the-2-am-brain-glitch_work/scene_03.png'
+duration 4.000
+file '/Users/raven/Desktop/projects/tiktok-faceless-factory/output/.20261229_204828_1_the-2-am-brain-glitch_work/scene_04.png'
+duration 4.000
+file '/Users/raven/Desktop/projects/tiktok-faceless-factory/output/.20261229_204828_1_the-2-am-brain-glitch_work/scene_04.png'
